@@ -79,12 +79,6 @@ export const evaluationNotes = [
     text: "Scoring was checked against four categories of answer quality. The log still needs to be written up.",
     href: "/products/ai-interview-coach",
   },
-  {
-    name: "EvalForge AI",
-    state: "In development",
-    text: "My own evaluation tool. I haven’t completed a graded run worth reporting yet.",
-    href: "/products/evalforge-ai",
-  },
 ];
 
 export const about = {

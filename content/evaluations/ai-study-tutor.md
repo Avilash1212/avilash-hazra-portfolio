@@ -3,7 +3,7 @@ title: "AI study tutor: when a better prompt changes nothing"
 product: AI Study Tutor
 status: Learning exercise
 type: Prompt comparison
-order: 4
+order: 5
 featured: false
 summary: Two prompts compared on the same 30 questions. Both scored the same, and the exercise exposed the limits of keyword scoring.
 objective: Test whether a tutor sticks to its study guide, handles ambiguity and admits when information is missing.

@@ -4,7 +4,7 @@ product: KnowledgeHub AI
 status: Completed
 type: Regression test of my own product
 date: "2026-11-09"
-order: 2
+order: 3
 featured: true
 summary: A 40-case test of a retrieval-based support assistant, covering conflicts, outdated documents, missing answers and prompt injection.
 objective: Check that the assistant cites valid evidence, abstains when evidence is missing and resists instructions hidden in documents.

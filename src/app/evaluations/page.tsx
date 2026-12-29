@@ -5,7 +5,7 @@ import { getEvaluations } from "@/lib/content";
 import { pageMetadata } from "@/lib/metadata";
 import { evaluationNotes } from "@/lib/site";
 
-const description = "AI evaluations by Avilash Hazra: methodology, test scenarios, criteria, findings, failure cases and recommendations for Perplexity, a RAG assistant and a recommendation prototype.";
+const description = "AI evaluations by Avilash Hazra: methodology, test scenarios, criteria, findings, failure cases and recommendations for Perplexity, Grammarly, a RAG assistant and a recommendation prototype.";
 export const metadata = pageMetadata({ title: "AI Evaluations", description, path: "/evaluations" });
 
 export default function EvaluationsPage() {

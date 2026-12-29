@@ -4,7 +4,7 @@ product: Status Music Assistant
 status: Completed
 type: Evaluation of my own prototype
 date: "2026-11-16"
-order: 3
+order: 4
 featured: true
 summary: 17 scenarios on a recommendation prototype, root causes traced in the code, and four scenarios retested after changes.
 objective: Find out whether recommendations match what the user meant, especially when they describe it in their own words.
